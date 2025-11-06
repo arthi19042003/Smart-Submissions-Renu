@@ -1,0 +1,293 @@
+/* ---------- Global App Layout (Professional White) ---------- */
+.App, .login-bg {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f8f9fc; /* soft white */
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+/* Remove previous purple overlay */
+.login-bg::before {
+  display: none;
+}
+
+/* ---------- Auth Container (Clean Corporate Card) ---------- */
+.auth-container {
+  width: 520px;
+  padding: 60px 45px;
+  background: #ffffff;
+  border-radius: 18px;
+
+  /* Clean subtle shadow */
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.06);
+  border: 1px solid #e8e8e8;
+
+  animation: fadeIn 0.4s ease-in-out;
+  text-align: center;
+}
+
+/* ✅ Purple Headings */
+.auth-container h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 28px;
+  color: #6a4ce8; /* Purple */
+}
+
+/* ---------- Input Fields ---------- */
+.auth-container .form-group {
+  margin-bottom: 18px;
+  text-align: left;
+}
+
+.auth-container label {
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.auth-container input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #d6d6d6;
+  border-radius: 10px;
+  background: white;
+  font-size: 15px;
+  transition: 0.25s;
+}
+
+.auth-container input:focus {
+  border-color: #6a4ce8;
+  box-shadow: 0 0 6px rgba(106, 76, 232, 0.25);
+  outline: none;
+}
+
+/* ---------- Button ---------- */
+.auth-container button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  background: linear-gradient(135deg, #6a4ce8, #4d2ed6);
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.auth-container button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(77, 46, 214, 0.35);
+}
+
+.auth-container button:disabled {
+  background: #c8c8c8;
+  cursor: not-allowed;
+}
+
+/* ---------- Links ---------- */
+.auth-container p {
+  margin-top: 18px;
+  color: #5a5a5a;
+  font-size: 14px;
+}
+
+.auth-container a {
+  color: #4d2ed6;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.auth-container a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Alerts ---------- */
+.success,
+.error {
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.success {
+  background: #e7f9ef;
+  color: #0d6b3a;
+  border-left: 4px solid #28a745;
+}
+
+.error {
+  background: #ffe7e9;
+  color: #9a1a26;
+  border-left: 4px solid #ff4b55;
+}
+
+/* ---------- Fade Animation ---------- */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .auth-container {
+    width: 90%;
+    padding: 40px 26px;
+  }
+
+  .auth-container h2 {
+    font-size: 24px;
+  }
+}
+
+
+
+/* ---------- Global Reset and Shared Styles ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f5f5f5;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s;
+}
+
+.btn-primary {
+  background-color: #007bff;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+}
+
+.btn-secondary {
+  background-color: #6c757d;
+  color: white;
+}
+
+.btn-secondary:hover {
+  background-color: #545b62;
+}
+
+.btn-danger {
+  background-color: #dc3545;
+  color: white;
+}
+
+.btn-danger:hover {
+  background-color: #c82333;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.form-group textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.error {
+  color: #dc3545;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.success {
+  color: #28a745;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  font-size: 18px;
+  color: #666;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .container {
+    padding: 15px;
+  }
+
+  .btn {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+
+  .card {
+    padding: 15px;
+  }
+
+  .form-group input,
+  .form-group textarea,
+  .form-group select {
+    font-size: 16px; /* Prevents zoom on mobile */
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 10px;
+  }
+
+  .btn {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}

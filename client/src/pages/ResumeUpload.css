@@ -1,0 +1,100 @@
+/* Whole Page White Background */
+.resume-page-bg {
+  min-height: 100vh;
+  width: 100%;
+  background: #ffffff;
+  padding: 90px 20px 40px;
+  display: flex;
+  justify-content: center;
+  font-family: "Inter", sans-serif;
+}
+
+/* Main Container box */
+.resume-container {
+  width: 1000px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #ececec;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+/* Page Title */
+.resume-container h1 {
+  font-size: 28px;
+  font-weight: 650;
+  color: #5b2eca;
+  text-align: center;
+  margin-bottom: 25px;
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+/* Section titles */
+.resume-container h2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #5b2eca;
+  margin-bottom: 12px;
+}
+
+/* Remove inner white card */
+.card {
+  background: none;
+  border: none;
+  padding: 0;
+  margin-bottom: 18px;
+}
+
+/* Inputs styling same as profile page */
+input[type="text"],
+input[type="file"] {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cfcfe8;
+  border-radius: 8px;
+  font-size: 15px;
+  background: #f7f2ff;
+  transition: .2s;
+  margin-bottom: 15px;
+}
+
+/* Focus effect same as profile */
+input:focus {
+  border-color: #5b2eca;
+  box-shadow: 0 0 6px rgba(91,46,202,0.3);
+}
+
+/* Upload button same style as profile save button */
+.btn-primary {
+  background: linear-gradient(90deg, #5b2eca, #8a4ff2);
+  border: none;
+  padding: 10px;
+  width: 650px;
+  border-radius: 10px;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  display: block;
+  margin: 25px auto 0;
+}
+
+.btn-primary:hover { opacity: .9; }
+
+/* Resume list container */
+.resume-list-box {
+  padding: 0;
+  background: none;
+  border: none;
+  margin-top: 20px;
+  font-size: 15px;
+  color: #555;
+}
+
+/* Mobile */
+@media(max-width:768px){
+  .resume-container { width: 95%; padding: 20px; }
+  .btn-primary { width: 100%; }
+}

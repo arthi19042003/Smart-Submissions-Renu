@@ -1,0 +1,137 @@
+/* Page Background */
+.profile-page-bg {
+  min-height: 100vh;
+  width: 100%;
+  background: #ffffff;
+  padding: 90px 20px 40px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Main Container */
+.profile-container {
+  width: 1000px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #ececec;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.profile-container h1 {
+  font-size: 28px;
+  font-weight: 650;
+  color: #5b2eca;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* Section Card */
+.card {
+  background: #ffffff;
+  border: 1px solid #e8e8e8;
+  padding: 18px;
+  border-radius: 10px;
+  margin-bottom: 22px;
+}
+
+/* Section Title */
+.profile-container h2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #5b2eca;
+  margin-bottom: 12px;
+}
+
+/* Inputs */
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cfcfe8;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: .2s;
+  background: #f8f4ff;
+}
+
+input:focus, textarea:focus {
+  border-color: #5b2eca;
+  background: white;
+  box-shadow: 0 0 6px rgba(91, 46, 202, 0.3);
+}
+
+/* 2 Column Layout */
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+/* Textarea */
+textarea {
+  height: 120px;
+}
+
+/* Skills container */
+.skills-input {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Skill Tag */
+.skill-tag {
+  background: #6a43ff;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 4px 6px 0 0;
+}
+
+/* Skill Remove Button */
+.skill-remove {
+  border: none;
+  background: none;
+  color: white;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+/* Buttons - Full width */
+.btn-purple,
+.add-skill-btn,
+.purple-btn {
+  background: linear-gradient(90deg, #5b2eca, #8a4ff2);
+  border: none;
+  color: white;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: .2s;
+
+  width: 75%;        /* ✅ Full width Save button */
+  max-width: 100%;
+  display: block;
+  margin: 10px auto;
+  text-align: center;
+}
+
+/* Hover */
+.btn-purple:hover,
+.add-skill-btn:hover,
+.purple-btn:hover {
+  opacity: .9;
+}
+
+/* Mobile Responsive */
+@media(max-width:768px) {
+  .form-row { grid-template-columns: 1fr; }
+  .profile-container { width: 95%; padding: 18px; }
+  .btn-purple, .add-skill-btn, .purple-btn { width: 95%; }
+}

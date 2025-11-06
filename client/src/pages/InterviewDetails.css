@@ -1,0 +1,191 @@
+/* =========================================================
+   INTERVIEWER DETAILS PAGE — MATCH PROFILE UI
+   ========================================================= */
+
+/* Background */
+.page.interviewer-bg {
+  min-height: 100vh;
+  width: 100%;
+  background: #ffffff;
+  padding: 110px 20px 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: "Inter", sans-serif;
+}
+
+/* Main card container */
+.card {
+  width: 900px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #ececec;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  margin-bottom: 25px;
+}
+
+/* Page Title */
+.form-title {
+  font-size: 28px;
+  font-weight: 650;
+  color: #5b2eca;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* Section Heading (same as profile) */
+.section-label {
+  font-size: 18px;
+  font-weight: 600;
+  color: #5b2eca;
+  margin-bottom: 12px;
+  margin-top: 18px;
+
+  padding-left: 8px;
+}
+
+/* Grid layout */
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+/* Label */
+label {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #161515;
+}
+
+/* Form Inputs (same style as profile) */
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cfcfe8;
+  border-radius: 8px;
+  font-size: 15px;
+  background: #f7f2ff;
+  transition: .2s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #5b2eca;
+  box-shadow: 0 0 6px rgba(91,46,202,0.3);
+  outline: none;
+}
+
+/* Textarea Height */
+textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+/* Violet Save Button */
+.purple-btn {
+  background: linear-gradient(90deg, #5b2eca, #8a4ff2);
+  border: none;
+  padding: 12px 25px;
+  width: 800px;
+  border-radius: 10px;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  display: block;
+  margin: 25px auto 0;
+}
+.purple-btn:hover { opacity: .9; }
+
+/* Rating stars */
+.rating-stars {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+.star {
+  font-size: 22px;
+  cursor: pointer;
+  color: #c5c5c5;
+  transition: 0.2s;
+}
+.star.active {
+  color: #ffb800;
+}
+
+/* Table Card */
+.records-card {
+  width: 900px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #ececec;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+/* Search Row */
+.search-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+/* Table */
+.table-header,
+.table-row {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1.1fr 1fr 1fr 0.6fr 1fr;
+  padding: 10px 8px;
+  font-size: 14px;
+  border-bottom: 1px solid #eee;
+}
+.table-header {
+  font-weight: 700;
+  color: #5b2eca;
+  background: #f7f2ff;
+  border-radius: 8px;
+}
+
+/* Buttons icons */
+.row-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+.icon {
+  cursor: pointer;
+  font-size: 18px;
+  color: #5b2eca;
+}
+.icon.delete {
+  color: #ff4b4b;
+}
+
+/* Status Badges (soft colors like profile) */
+.badge {
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.badge.pending { background: #fff4c4; color: #6b5800; }
+.badge.scheduled { background: #dce7ff; color: #003e79; }
+.badge.completed { background: #caffd3; color: #00581c; }
+.badge.cancelled { background: #ffd4d4; color: #8b0000; }
+.badge.pass { background: #d6ffd8; color: #056b00; }
+.badge.fail { background: #ffd3d3; color: #9e0000; }
+
+/* Mobile */
+@media(max-width:768px){
+  .grid-2 { grid-template-columns: 1fr; }
+  .card, .records-card { width: 95%; padding: 20px; }
+  .purple-btn { width: 100%; }
+  .table-header, .table-row { font-size: 12px; }
+}
